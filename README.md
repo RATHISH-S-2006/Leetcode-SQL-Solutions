@@ -26,6 +26,7 @@ A collection of MySQL solutions for 30 LeetCode SQL problems, organized by diffi
 | 595 | Big Countries | Easy | [SQL](./Easy/595-Big-Countries.sql) |
 | 596 | Classes With at Least 5 Students | Easy | [SQL](./Easy/596-Classes-With-at-Least-5-Students.sql) |
 | 607 | Sales Person | Easy | [SQL](./Easy/607-Sales-Person.sql) |
+| 608 | Tree Node | Medium | [SQL](./Medium/608-Tree-Node.sql) |
 | 610 | Triangle Judgement | Easy | [SQL](./Easy/610-Triangle-Judgement.sql) |
 | 619 | Biggest Single Number | Easy | [SQL](./Easy/619-Biggest-Single-Number.sql) |
 | 620 | Not Boring Movies | Easy | [SQL](./Easy/620-Not-Boring-Movies.sql) |
